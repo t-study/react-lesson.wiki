@@ -4,7 +4,7 @@
 ### Node.js for NPM
 1. Download [Node.js](https://nodejs.org/en/download/) & Install
 2. Test on Command Prompt
-```shell
+```bash
 /> npm -v
 6.14.13
 ```
@@ -12,7 +12,7 @@
 ### Git Client
 1. Download [Git CLI](https://git-scm.com/downloads) & Install
 2. Test on Command Prompt
-```shell
+```bash
 /> git --version
 git version 2.32.0.windows.2
 ```
@@ -23,6 +23,11 @@ git version 2.32.0.windows.2
 2. Run
 
 #### VSCode Extensions
+*  ES7 React/Redux/GraphQL/React-Native snippets
+*  Bracket Pair Colorizer
+*  Auto Rename Tag
+* Prettier - Code formatter
+
 
 ### Tools
 * [React Developer Tools](https://chrome.google.com/webstore/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi)
@@ -31,11 +36,11 @@ git version 2.32.0.windows.2
 
 ## # Create project using create-react-app
 1. Create react project
-```shell
+```bash
 /react-workspace/> npx create-react-app react-lesson
 ```
 2. Run
-```shell
+```bash
 /react-workspace/> cd react-lesson
 /react-lesson/> npm start
 
@@ -47,15 +52,14 @@ You can now view react-lesson in the browser.
 
 ## # Working with Git
 1. Initializing Git with branch
-```shell
+```bash
 /react-lesson/> git init -b {YourBranchName}
 
 Initialized empty Git repository in D:/react-workspace/react-lesson/.git/
 ```
 2. Connect with the repository
  Get repository uri from GitHub: https://github.com/t-study/react-lesson.git
-Connect to the repository
-```shell
+```bash
 # add remote url
 /react-lesson/> git remote add origin https://github.com/t-study/react-lesson.git
 
@@ -73,8 +77,23 @@ origin  https://github.com/t-study/react-lesson.git (push)
 ```
 
 3. Add files and commit, push
-```shell
+```bash
 /react-lesson/> git add --all
 /react-lesson/> git commit -m "Initial commit"
 /react-lesson/> git push origin {YourBranchName}
 ```
+
+4. Add tag
+```bash
+/react-lesson/> git tag -a "(khwon)Lesson.12" -m "Lesson.12 Props"
+/react-lesson/> git push origin --tags
+```
+
+5. Tips
+* Changing the latest Git commit message
+1.  ```bash
+    git commit --amend -m "New message"
+    ```
+2. ```bash
+   git push --force {repository-name} {branch-name}
+    ```
