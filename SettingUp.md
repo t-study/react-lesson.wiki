@@ -91,9 +91,7 @@ origin  https://github.com/t-study/react-lesson.git (push)
 
 5. Tips
 * Changing the latest Git commit message
-1.  ```bash
-    git commit --amend -m "New message"
-    ```
-2. ```bash
-   git push --force {repository-name} {branch-name}
-    ```
+```bash
+/> git commit --amend -m "New message"
+/> git push --force {repository-name} {branch-name}
+```
