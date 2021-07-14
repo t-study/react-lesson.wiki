@@ -1,0 +1,82 @@
+# ReactJS | Setting up Development Environment
+
+## # Install Softwares
+### Node.js for NPM
+1. Download [Node.js](https://nodejs.org/en/download/) & Install
+2. Test on Command Prompt
+```shell
+/> npm -v
+6.14.13
+```
+
+### Git Client
+1. Download [Git CLI](https://git-scm.com/downloads) & Install
+2. Test on Command Prompt
+```shell
+/> git --version
+git version 2.32.0.windows.2
+```
+
+### Visual Studio Code
+#### Code editor
+1. Download [Visual Studio Code](https://code.visualstudio.com/Download) & Install
+2. Run
+
+#### VSCode Extensions
+
+### Tools
+* [React Developer Tools](https://chrome.google.com/webstore/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi)
+ Chrome extension for React. Adds React debugging tools to the Chrome Developer Tools
+
+
+## # Create project using create-react-app
+1. Create react project
+```shell
+/react-workspace/> npx create-react-app react-lesson
+```
+2. Run
+```shell
+/react-workspace/> cd react-lesson
+/react-lesson/> npm start
+
+Compiled successfully!
+You can now view react-lesson in the browser.
+  Local:            http://localhost:3000
+  On Your Network:  http://192.168.10.101:3000
+```
+
+## # Working with Git
+1. Initializing Git with branch
+```shell
+/react-lesson/> git init -b khwon
+
+Initialized empty Git repository in D:/react-workspace/react-lesson/.git/
+```
+2. Connect with the repository
+2.1. Get repository uri from GitHub
+
+> https://github.com/t-study/react-lesson.git
+
+2.2. Connect
+```shell
+/react-lesson/> git remote add origin https://github.com/t-study/react-lesson.git
+/react-lesson/> git config --global user.email "khwon@tsoft.co.kr"
+/react-lesson/> git config --global user.name "Won Kilho"
+```
+2.3. Check 
+```shell
+/react-lesson/> git remote -v
+
+origin  https://github.com/t-study/react-lesson.git (fetch)
+origin  https://github.com/t-study/react-lesson.git (push)
+```
+
+2.4. Add files and commit
+```shell
+/react-lesson/> git add --all
+/react-lesson/> git commit -m "Initial commit"
+```
+2.4. Pull the source
+```shell
+/react-lesson/> git push origin khwon
+```
