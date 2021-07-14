@@ -53,31 +53,28 @@ You can now view react-lesson in the browser.
 Initialized empty Git repository in D:/react-workspace/react-lesson/.git/
 ```
 2. Connect with the repository
-  * Get repository uri from GitHub
-
-> https://github.com/t-study/react-lesson.git
-
-  * Connect to the repository and set user info
+ Get repository uri from GitHub: https://github.com/t-study/react-lesson.git
+Connect to the repository
 ```shell
+# add remote url
 /react-lesson/> git remote add origin https://github.com/t-study/react-lesson.git
-/react-lesson/> git config --global user.email "{YourEmail}"
-/react-lesson/> git config --global user.name "{YourName}"
-```
-  * Check 
-```shell
-/react-lesson/> git remote -v
 
+# check remote url
+/react-lesson/> git remote -v
 origin  https://github.com/t-study/react-lesson.git (fetch)
 origin  https://github.com/t-study/react-lesson.git (push)
+
+# add user info
+/react-lesson/> git config --global user.email "{YourEmail}"
+/react-lesson/> git config --global user.name "{YourName}"
+
+# check user.email
+/react-lesson/> git config user.email
 ```
 
-3. Commit & Push Sources
-  * Add files and commit
+3. Add files and commit, push
 ```shell
 /react-lesson/> git add --all
 /react-lesson/> git commit -m "Initial commit"
-```
-  * Push the source
-```shell
 /react-lesson/> git push origin {YourBranchName}
 ```
