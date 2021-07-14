@@ -53,11 +53,11 @@ You can now view react-lesson in the browser.
 Initialized empty Git repository in D:/react-workspace/react-lesson/.git/
 ```
 2. Connect with the repository
-2.1. Get repository uri from GitHub
+  * Get repository uri from GitHub
 
 > https://github.com/t-study/react-lesson.git
 
-2.2. Connect
+  * Connect to the repository and set user info
 ```shell
 /react-lesson/> git remote add origin https://github.com/t-study/react-lesson.git
 /react-lesson/> git config --global user.email "{YourEmail}"
