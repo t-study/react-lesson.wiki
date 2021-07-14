@@ -63,7 +63,7 @@ Initialized empty Git repository in D:/react-workspace/react-lesson/.git/
 /react-lesson/> git config --global user.email "{YourEmail}"
 /react-lesson/> git config --global user.name "{YourName}"
 ```
-2.3. Check 
+  * Check 
 ```shell
 /react-lesson/> git remote -v
 
@@ -71,12 +71,13 @@ origin  https://github.com/t-study/react-lesson.git (fetch)
 origin  https://github.com/t-study/react-lesson.git (push)
 ```
 
-2.4. Add files and commit
+3. Commit & Push Sources
+  * Add files and commit
 ```shell
 /react-lesson/> git add --all
 /react-lesson/> git commit -m "Initial commit"
 ```
-2.4. Pull the source
+  * Push the source
 ```shell
 /react-lesson/> git push origin {YourBranchName}
 ```
