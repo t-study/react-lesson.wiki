@@ -48,7 +48,7 @@ You can now view react-lesson in the browser.
 ## # Working with Git
 1. Initializing Git with branch
 ```shell
-/react-lesson/> git init -b khwon
+/react-lesson/> git init -b {YourBranchName}
 
 Initialized empty Git repository in D:/react-workspace/react-lesson/.git/
 ```
@@ -60,8 +60,8 @@ Initialized empty Git repository in D:/react-workspace/react-lesson/.git/
 2.2. Connect
 ```shell
 /react-lesson/> git remote add origin https://github.com/t-study/react-lesson.git
-/react-lesson/> git config --global user.email "khwon@tsoft.co.kr"
-/react-lesson/> git config --global user.name "Won Kilho"
+/react-lesson/> git config --global user.email "{YourEmail}"
+/react-lesson/> git config --global user.name "{YourName}"
 ```
 2.3. Check 
 ```shell
@@ -78,5 +78,5 @@ origin  https://github.com/t-study/react-lesson.git (push)
 ```
 2.4. Pull the source
 ```shell
-/react-lesson/> git push origin khwon
+/react-lesson/> git push origin {YourBranchName}
 ```
