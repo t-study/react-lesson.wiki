@@ -1,3 +1,3 @@
 # TSoft React Study
 
-# #[개발환경설정](settingup)
+# #[개발환경설정](SettingUp)
