@@ -90,7 +90,8 @@ origin  https://github.com/t-study/react-lesson.git (push)
 ```
 
 5. Get project from Git
-clone: Clone a repository into a new directory
+
+* clone: Clone a repository into a new directory
 ```bash
 # clone project
 /> git clone {repo_url}
@@ -99,7 +100,8 @@ clone: Clone a repository into a new directory
 # clone with tag name, branch name
 git clone --branch {tag_name} {repo_url}
 ```
-checkout: Switch branches or restore working tree files
+
+* checkout: Switch branches or restore working tree files
 ```bash
 /> git checkout {existing_branch}
 /> git checkout tags/{tag} -b {existing_branch}
