@@ -1,9 +1,10 @@
 # References
 
 ## Sites
-* [React](https://reactjs.org/): React 공식 사이트
+* [React](https://reactjs.org/): React official site
+* [Node.js](https://nodejs.org/en/download/): Node.js official site
 * [생활코딩 React](https://opentutorials.org/module/4058)
-* [RealWorld](https://github.com/gothinkster/realworld): Fullstack 데모 프로젝트
+* [RealWorld](https://github.com/gothinkster/realworld): The mother of all demo apps
 
 ## Tools
 * [Visual Studio Code](https://code.visualstudio.com/Download): Code Editor
