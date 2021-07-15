@@ -89,7 +89,23 @@ origin  https://github.com/t-study/react-lesson.git (push)
 /react-lesson/> git push origin --tags
 ```
 
-5. Tips
+5. Get project from Git
+clone: Clone a repository into a new directory
+```bash
+# clone project
+/> git clone {repo_url}
+# clone project into new folder
+/> git clone {repo_url} {folder_name}
+# clone with tag name, branch name
+git clone --branch {tag_name} {repo_url}
+```
+checkout: Switch branches or restore working tree files
+```bash
+/> git checkout {existing_branch}
+/> git checkout tags/{tag} -b {existing_branch}
+```
+
+6. Tips
 * Changing the latest Git commit message
 ```bash
 /> git commit --amend -m "New message"
