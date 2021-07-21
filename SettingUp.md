@@ -80,6 +80,8 @@ origin  https://github.com/t-study/react-lesson.git (push)
 ```bash
 /react-lesson/> git add --all
 /react-lesson/> git commit -m "Initial commit"
+# create branch
+/react-lesson/> git checkout -b {YourBranchName}
 /react-lesson/> git push origin {YourBranchName}
 ```
 
