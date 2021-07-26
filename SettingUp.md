@@ -32,7 +32,11 @@ git version 2.32.0.windows.2
 ### Tools
 * [React Developer Tools](https://chrome.google.com/webstore/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi)
  Chrome extension for React. Adds React debugging tools to the Chrome Developer Tools
-
+* [Redux DevTools](https://chrome.google.com/webstore/detail/redux-devtools/lmhkpmbekcpmknklioeibfkpmmfibljd?hl=en) Chrome extension for Redux.
+  * When creating store, you have to add the code below. `window.__REDUX_DEVTOOLS_EXTENSION__ && window.__REDUX_DEVTOOLS_EXTENSION__()`
+```javascript
+const store = createStore(reducers, window.__REDUX_DEVTOOLS_EXTENSION__ && window.__REDUX_DEVTOOLS_EXTENSION__());
+```
 
 ## # Create project using create-react-app
 1. Create react project
